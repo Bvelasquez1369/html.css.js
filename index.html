@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habilidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Recuento de habilidades</h1>
+        
+        <!-- Sección de tecnologías (checkboxes) -->
+        <div class="tech-section">
+            <h3>Tecnologías que estoy aprendiendo:</h3>
+            <label><input type="checkbox" id="htmlCheck"> HTML</label>
+            <label><input type="checkbox" id="cssCheck"> CSS</label>
+            <label><input type="checkbox" id="jsCheck"> JavaScript</label>
+            <label><input type="checkbox" id="gitCheck"> Git</label>
+            <label><input type="checkbox" id="sqlCheck"> SQL</label>
+            <button id="btnMostrar">Mostrar seleccionadas</button>
+            <p id="seleccionadas"></p>
+        </div>
+
+        <!-- Contador -->
+        <div class="counter-section">
+            <h2>Contador</h2>
+            <div id="contadorDisplay" class="contador">0</div>
+            <div class="botones">
+                <button id="btnIncrementar">+1</button>
+                <button id="btnDecrementar">-1</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
